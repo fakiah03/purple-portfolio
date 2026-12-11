@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none">
+  <defs>
+    <linearGradient id="splashGrad" x1="40" y1="30" x2="320" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E879F9"/>
+      <stop offset="48%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#6B21A8"/>
+    </linearGradient>
+    <linearGradient id="hijabPortrait" x1="100" y1="60" x2="265" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="55%" stop-color="#7E22CE"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
+    </linearGradient>
+    <linearGradient id="skinPortrait" x1="145" y1="115" x2="225" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE0C8"/>
+      <stop offset="100%" stop-color="#F4BFA0"/>
+    </linearGradient>
+    <linearGradient id="hoodiePortrait" x1="70" y1="245" x2="290" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#241E3A"/>
+      <stop offset="100%" stop-color="#110E1E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Dark Background -->
+  <rect width="360" height="360" rx="28" fill="#13111F"/>
+
+  <!-- Vibrant Electric Purple Paint-Splatter Burst -->
+  <g fill="url(#splashGrad)" opacity="0.92">
+    <path d="M182 32 C226 24, 272 52, 294 94 C318 138, 326 192, 298 242 C272 288, 212 316, 152 308 C92 300, 44 252, 46 186 C48 124, 88 74, 134 48 C150 38, 166 34, 182 32 Z"/>
+    <!-- Paint Drops & Splatters -->
+    <circle cx="52" cy="86" r="14"/>
+    <circle cx="316" cy="76" r="11"/>
+    <circle cx="328" cy="148" r="8"/>
+    <circle cx="40" cy="252" r="9"/>
+    <circle cx="318" cy="272" r="12"/>
+    <ellipse cx="86" cy="52" rx="16" ry="7" transform="rotate(-24 86 52)"/>
+  </g>
+
+  <!-- Neon Lilac Doodle Accents -->
+  <path d="M294 58 L280 86 L292 86 L286 112 L310 78 L298 78 Z" fill="#F5D0FE"/>
+  <path d="M52 146 L58 156 L69 160 L58 164 L52 174 L46 164 L35 160 L46 156 Z" fill="#E9D5FF"/>
+
+  <!-- Hoodie Shoulders -->
+  <g stroke="#090710" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M62 360 C72 286, 114 256, 180 256 C246 256, 288 286, 298 360 Z" fill="url(#hoodiePortrait)"/>
+    <path d="M138 284 L132 346" stroke="#C084FC" stroke-width="4"/>
+    <path d="M222 284 L228 346" stroke="#C084FC" stroke-width="4"/>
+  </g>
+
+  <!-- Hijab -->
+  <g stroke="#090710" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M100 176 C98 98, 138 62, 182 62 C228 62, 266 100, 262 178 C258 226, 248 264, 224 282 C196 300, 162 300, 134 280 C112 262, 102 224, 100 176 Z" fill="url(#hijabPortrait)"/>
+    <!-- Inner Cap -->
+    <path d="M126 148 C138 116, 166 106, 198 112 C220 116, 232 132, 236 150 C208 124, 152 124, 126 148 Z" fill="#2E1065" stroke-width="3"/>
+  </g>
+
+  <!-- Neck & Face -->
+  <g stroke="#090710" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M158 228 L158 264 C172 272, 190 272, 202 264 L202 228 Z" fill="#E8AC8B"/>
+    <path d="M126 154 C126 202, 146 238, 180 240 C216 240, 236 202, 236 154 C236 126, 212 114, 180 114 C148 114, 126 126, 126 154 Z" fill="url(#skinPortrait)"/>
+  </g>
+
+  <!-- Warm Energetic Smile & Eyes -->
+  <g stroke="#1A0F2E" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Eyebrows -->
+    <path d="M142 154 C150 148, 162 148, 170 153" stroke-width="3.8" fill="none"/>
+    <path d="M192 153 C200 148, 212 148, 220 154" stroke-width="3.8" fill="none"/>
+    <!-- Left Eye -->
+    <ellipse cx="156" cy="176" rx="11" ry="12" fill="#1A0F2E"/>
+    <ellipse cx="156" cy="178" rx="7" ry="7" fill="#7E22CE" stroke="none"/>
+    <circle cx="156" cy="178" r="3.8" fill="#12091F" stroke="none"/>
+    <circle cx="160" cy="171" r="3.5" fill="#FFFFFF" stroke="none"/>
+    <!-- Right Eye -->
+    <ellipse cx="206" cy="176" rx="11" ry="12" fill="#1A0F2E"/>
+    <ellipse cx="206" cy="178" rx="7" ry="7" fill="#7E22CE" stroke="none"/>
+    <circle cx="206" cy="178" r="3.8" fill="#12091F" stroke="none"/>
+    <circle cx="210" cy="171" r="3.5" fill="#FFFFFF" stroke="none"/>
+    <!-- Blush -->
+    <ellipse cx="144" cy="194" rx="10" ry="5" fill="#F472B6" opacity="0.35" stroke="none"/>
+    <ellipse cx="218" cy="194" rx="10" ry="5" fill="#F472B6" opacity="0.35" stroke="none"/>
+    <!-- Nose -->
+    <path d="M180 183 C178 188, 179 192, 183 192" stroke-width="2.8" fill="none"/>
+    <!-- Smile -->
+    <path d="M161 206 C173 211, 189 211, 201 205 C197 222, 169 224, 161 206 Z" fill="#FFFFFF" stroke-width="3.4"/>
+  </g>
+
+  <!-- Hijab Front Drape -->
+  <g stroke="#090710" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M112 222 C136 254, 178 266, 232 248 C244 242, 254 228, 258 214 C260 244, 252 274, 228 288 C192 310, 144 304, 118 276 C108 260, 106 240, 112 222 Z" fill="#8B5CF6"/>
+    <path d="M132 254 C164 274, 204 272, 238 254" stroke="#4C1D95" stroke-width="3.2" fill="none"/>
+    <circle cx="180" cy="258" r="4.5" fill="#E879F9" stroke="#090710" stroke-width="2.2"/>
+  </g>
+</svg>

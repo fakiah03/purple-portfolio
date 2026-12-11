@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <!-- Neon Purple Rim Glow -->
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <radialGradient id="bgAura" cx="52%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#7E22CE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#09090F" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="hijabMain" x1="180" y1="80" x2="430" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="52%" stop-color="#7E22CE"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
+    </linearGradient>
+
+    <linearGradient id="hijabHighlight" x1="210" y1="90" x2="360" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E9D5FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="hoodieGrad" x1="160" y1="300" x2="490" y2="570" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#221D35"/>
+      <stop offset="55%" stop-color="#151224"/>
+      <stop offset="100%" stop-color="#0D0B17"/>
+    </linearGradient>
+
+    <linearGradient id="laptopGrad" x1="115" y1="400" x2="355" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6D648A"/>
+      <stop offset="50%" stop-color="#4B4366"/>
+      <stop offset="100%" stop-color="#312B47"/>
+    </linearGradient>
+
+    <linearGradient id="skinGrad" x1="270" y1="150" x2="365" y2="295" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE0C8"/>
+      <stop offset="100%" stop-color="#F4BFA0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle Background Aura -->
+  <circle cx="315" cy="295" r="265" fill="url(#bgAura)"/>
+
+  <!-- Floating Street-Art Doodles -->
+  <path d="M470 112 L448 158 L466 158 L456 202 L494 148 L475 148 Z" fill="#E879F9" filter="url(#neonGlow)"/>
+  <path d="M124 214 L131 227 L145 232 L131 237 L124 250 L117 237 L103 232 L117 227 Z" fill="#C084FC"/>
+  <path d="M495 274 C512 288, 496 310, 514 326" stroke="#A855F7" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="145" cy="145" r="5" fill="#E879F9"/>
+  <circle cx="468" cy="240" r="4" fill="#E9D5FF"/>
+
+  <!-- ================= CHARACTER SILHOUETTE RIM GLOW ================= -->
+  <g filter="url(#neonGlow)" opacity="0.85">
+    <path d="M210 210 C205 112, 285 68, 365 92 C432 112, 444 195, 428 286 C484 316, 526 392, 540 546 L112 546 C110 460, 128 386, 178 344 C192 318, 206 270, 210 210 Z"
+          stroke="#C084FC" stroke-width="6" fill="none"/>
+  </g>
+
+  <!-- ================= HOODIE BODY & SLEEVES ================= -->
+  <g stroke="#090710" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Left Sleeve (raised for peace sign) -->
+    <path d="M236 334 C194 344, 152 374, 134 426 L206 446 C220 412, 240 392, 266 382 Z" fill="url(#hoodieGrad)"/>
+    <!-- Hoodie Torso -->
+    <path d="M230 326 C272 308, 378 308, 434 338 C490 368, 526 442, 540 554 L165 554 C172 456, 192 362, 230 326 Z" fill="url(#hoodieGrad)"/>
+    <!-- Hoodie Collar & Hood Back Fold -->
+    <path d="M242 324 C282 362, 374 362, 424 328 C448 342, 456 376, 438 398 C374 424, 286 420, 224 388 C210 368, 220 338, 242 324 Z" fill="#1E1933"/>
+    <!-- Purple Hoodie Drawstrings -->
+    <path d="M294 382 C292 418, 286 442, 282 464" stroke="#C084FC" stroke-width="4.5"/>
+    <path d="M352 384 C356 418, 362 442, 366 466" stroke="#C084FC" stroke-width="4.5"/>
+    <circle cx="282" cy="468" r="4" fill="#E879F9" stroke="none"/>
+    <circle cx="366" cy="470" r="4" fill="#E879F9" stroke="none"/>
+    <!-- Purple Sleeve Accent Stripes -->
+    <path d="M448 396 C474 432, 492 478, 502 536" stroke="#A855F7" stroke-width="5" opacity="0.7"/>
+    <path d="M462 390 C488 426, 506 472, 516 530" stroke="#E879F9" stroke-width="3" opacity="0.6"/>
+  </g>
+
+  <!-- Hoodie Chest Print Text -->
+  <g fill="#F8F7FC" font-family="'Permanent Marker', 'Comic Sans MS', cursive" font-size="22" text-anchor="middle" transform="rotate(-4 425 452)">
+    <text x="424" y="424">GOOD</text>
+    <text x="426" y="449" fill="#E9D5FF">CODE</text>
+    <text x="428" y="474">BETTER</text>
+    <text x="430" y="499" fill="#C084FC">DAYS</text>
+    <text x="430" y="523" font-size="20" fill="#E879F9">:)</text>
+  </g>
+
+  <!-- ================= HIJAB (BACK & DRAPED FRONT) ================= -->
+  <g stroke="#090710" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Outer Hijab Silhouette -->
+    <path d="M214 218 C210 120, 274 74, 344 82 C414 90, 444 156, 434 244 C428 296, 420 338, 396 364 C354 390, 286 388, 246 356 C220 332, 216 276, 214 218 Z" fill="url(#hijabMain)"/>
+    <!-- Soft Sheen Highlight on Top of Hijab -->
+    <path d="M236 172 C244 114, 304 92, 360 104 C392 112, 408 142, 406 174 C368 128, 278 122, 236 172 Z" fill="url(#hijabHighlight)" stroke="none"/>
+    <!-- Inner Underscarf / Inner Cap -->
+    <path d="M250 186 C264 146, 314 134, 356 146 C380 154, 392 174, 394 196 C362 164, 286 160, 250 186 Z" fill="#2E1065" stroke-width="3.5"/>
+  </g>
+
+  <!-- ================= FACE & EXPRESSION ================= -->
+  <g stroke="#090710" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Neck -->
+    <path d="M298 286 L298 326 C318 336, 342 336, 356 322 L352 284 Z" fill="#E8AC8B"/>
+    <!-- Face Shape -->
+    <path d="M256 196 C254 252, 278 296, 326 300 C372 302, 396 258, 394 198 C392 166, 364 152, 326 152 C284 152, 258 168, 256 196 Z" fill="url(#skinGrad)"/>
+  </g>
+
+  <!-- Facial Features (Warm Smile + Playful Wink) -->
+  <g stroke="#1B1028" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Eyebrows -->
+    <path d="M276 198 C288 190, 302 190, 312 196" stroke-width="4.5" fill="none"/>
+    <path d="M338 194 C350 188, 366 190, 376 198" stroke-width="4.5" fill="none"/>
+    <!-- Left Eye (Playful Wink) -->
+    <path d="M277 222 C287 211, 301 212, 310 223" stroke-width="5" fill="none"/>
+    <path d="M274 220 L269 216" stroke-width="3.2" fill="none"/>
+    <!-- Right Eye (Sparkling Open Anime Eye) -->
+    <ellipse cx="354" cy="222" rx="14" ry="15" fill="#1A0F2E" stroke="#1A0F2E" stroke-width="3"/>
+    <ellipse cx="355" cy="225" rx="9" ry="9" fill="#7E22CE" stroke="none"/>
+    <circle cx="355" cy="224" r="5" fill="#12091F" stroke="none"/>
+    <circle cx="360" cy="216" r="4.5" fill="#FFFFFF" stroke="none"/>
+    <circle cx="348" cy="228" r="2.2" fill="#E9D5FF" stroke="none"/>
+    <path d="M338 214 C346 205, 364 205, 371 215" stroke-width="4.5" fill="none"/>
+    <!-- Cute Rosy Blush -->
+    <ellipse cx="282" cy="242" rx="13" ry="6.5" fill="#F472B6" opacity="0.35" stroke="none"/>
+    <ellipse cx="366" cy="244" rx="13" ry="6.5" fill="#F472B6" opacity="0.35" stroke="none"/>
+    <!-- Nose -->
+    <path d="M324 231 C321 238, 323 243, 329 243" stroke-width="3.2" fill="none"/>
+    <!-- Bright Open Smile -->
+    <path d="M300 258 C316 264, 338 264, 352 256 C348 278, 314 282, 300 258 Z" fill="#FFFFFF" stroke-width="3.8"/>
+    <path d="M310 272 C322 276, 336 275, 344 268" stroke="#F472B6" stroke-width="3" fill="none"/>
+  </g>
+
+  <!-- Draped Hijab Scarf Folds Over Chin & Shoulders -->
+  <g stroke="#090710" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M236 276 C264 316, 322 332, 390 314 C408 308, 422 290, 426 268 C432 304, 426 346, 396 366 C342 396, 266 382, 232 344 C222 324, 224 298, 236 276 Z" fill="#8B5CF6"/>
+    <!-- Hijab Fold Lines -->
+    <path d="M254 314 C298 342, 354 342, 404 316" stroke="#4C1D95" stroke-width="3.8" fill="none"/>
+    <path d="M266 342 C312 362, 360 360, 396 340" stroke="#4C1D95" stroke-width="3.2" fill="none"/>
+    <!-- Tiny Cute Hijab Pin -->
+    <circle cx="326" cy="322" r="5" fill="#E879F9" stroke="#090710" stroke-width="2.5"/>
+  </g>
+
+  <!-- ================= PEACE SIGN HAND (LEFT) ================= -->
+  <g stroke="#090710" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Wrist & Cuff -->
+    <path d="M132 372 C148 362, 174 364, 190 378 L184 410 L126 402 Z" fill="#2A2245"/>
+    <!-- Palm -->
+    <path d="M136 330 C134 352, 140 374, 162 378 C184 380, 196 364, 196 342 C196 326, 184 318, 168 318 Z" fill="url(#skinGrad)"/>
+    <!-- Index Finger (V-sign left) -->
+    <path d="M142 330 L124 268 C122 258, 134 252, 142 260 L160 322" fill="url(#skinGrad)"/>
+    <!-- Middle Finger (V-sign right) -->
+    <path d="M162 322 L166 258 C168 248, 182 250, 182 262 L180 324" fill="url(#skinGrad)"/>
+    <!-- Curled Ring & Pinky + Thumb -->
+    <path d="M178 326 C194 324, 198 340, 184 346" fill="url(#skinGrad)"/>
+    <path d="M142 338 C156 332, 174 338, 174 352 C174 362, 154 362, 144 354 Z" fill="url(#skinGrad)"/>
+  </g>
+
+  <!-- ================= LAPTOP IN FOREGROUND ================= -->
+  <g stroke="#090710" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Laptop Lid -->
+    <path d="M126 402 L346 402 C356 402, 362 410, 362 420 L356 544 L138 544 L118 420 C116 410, 120 402, 126 402 Z" fill="url(#laptopGrad)"/>
+    <!-- Laptop Base Edge -->
+    <path d="M98 544 L394 544 C400 544, 404 550, 400 556 L104 556 C96 556, 94 548, 98 544 Z" fill="#2A2442"/>
+    <!-- Right Hand Resting Near Laptop -->
+    <path d="M360 518 C382 516, 402 526, 404 544 L356 544 Z" fill="url(#skinGrad)"/>
+  </g>
+
+  <!-- Laptop Stickers & Graffiti Text -->
+  <g font-family="'Caveat', 'Comic Sans MS', cursive" font-weight="700" fill="#0F0B1E" transform="rotate(-6 225 475)">
+    <text x="164" y="446" font-size="27">Code</text>
+    <text x="172" y="474" font-size="27">Design</text>
+    <text x="180" y="502" font-size="27">Create</text>
+    <text x="190" y="530" font-size="27">Repeat</text>
+  </g>
+  <!-- Cute Neon Purple Crown Sticker on Laptop -->
+  <path d="M276 472 L272 446 L289 458 L300 438 L311 458 L328 446 L324 472 Z"
+        stroke="#E879F9" stroke-width="4" stroke-linejoin="round" fill="rgba(232,121,249,0.22)" transform="rotate(8 300 456)"/>
+</svg>

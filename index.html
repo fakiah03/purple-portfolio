@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAKIAH. — Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Siti Norufakiah Adnan (Fakiah) — Full-Stack Developer, Data Analyst & Creative Builder crafting modern web apps, CRM systems, and AI-powered tools.">
+  <meta name="theme-color" content="#09090F">
+
+  <!-- Google Fonts: Street Brush + Handwritten Doodles + Modern Geometric Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Permanent+Marker&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Devicon & Lucide-style icons via Font Awesome / Devicon CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Ambient Purple Paint Splatters (Edge Decorative Layer) -->
+  <div class="bg-splatters" aria-hidden="true">
+    <div class="splatter splatter-tl"></div>
+    <div class="splatter splatter-tr"></div>
+    <div class="splatter splatter-ml"></div>
+    <div class="splatter splatter-mr"></div>
+    <div class="splatter splatter-bl"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <a href="#home" class="brand" aria-label="Fakiah Home">
+        <span class="brand-name">FAKIAH<span class="brand-dot">.</span></span>
+        <span class="brand-role">Full-Stack Developer</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="#contact" class="btn btn-pill-glow">
+          Let's Talk <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle Menu" aria-controls="nav-links" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="hero">
+      <!-- Floating Side Handwritten Doodles -->
+      <aside class="side-doodle side-doodle-left" aria-hidden="true">
+        <svg class="doodle-arrow-curve" viewBox="0 0 60 36" fill="none">
+          <path d="M8 28 C18 8, 42 6, 52 16 M44 10 L53 17 L43 22" stroke="#C084FC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <p class="handwritten-note">Creative<br>Developer<br>Problem Solver<br>Always Learning</p>
+        <svg class="doodle-arrow-down" viewBox="0 0 50 60" fill="none">
+          <path d="M14 6 C8 26, 20 44, 38 50 M30 42 L40 50 L29 55" stroke="#A855F7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </aside>
+
+      <aside class="side-doodle side-doodle-right" aria-hidden="true">
+        <svg class="doodle-bolt" viewBox="0 0 36 54" fill="none">
+          <path d="M22 2 L6 28 L18 28 L13 52 L31 22 L19 22 Z" fill="#E879F9"/>
+        </svg>
+        <p class="handwritten-note">Ideas<br>To<br>Reality<br><span class="code-doodle">&lt;/&gt;</span></p>
+        <svg class="doodle-zigzag" viewBox="0 0 36 56" fill="none">
+          <path d="M18 4 L28 18 L12 30 L26 48" stroke="#C084FC" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </aside>
+
+      <div class="container hero-grid">
+        <!-- Left: Typography & CTAs -->
+        <div class="hero-copy">
+          <div class="hero-intro-row">
+            <span class="hey-text">Hey,</span>
+            <svg class="hey-arrow" viewBox="0 0 42 26" fill="none" aria-hidden="true">
+              <path d="M4 6 C14 20, 26 20, 36 16 M29 11 L37 16 L30 22" stroke="#E9D5FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="im-text">I'm</span>
+            <!-- Hand-drawn Crown -->
+            <svg class="hero-crown" viewBox="0 0 64 46" fill="none" aria-hidden="true">
+              <path d="M8 36 L4 12 L22 24 L32 6 L42 24 L60 12 L56 36 Z" stroke="#E879F9" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+              <path d="M10 42 L54 42" stroke="#C084FC" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <h1 class="hero-name">
+            <span class="name-brush">FAKIAH</span>
+            <svg class="name-underline" viewBox="0 0 340 24" fill="none" aria-hidden="true">
+              <path d="M8 17 C95 6, 225 4, 332 12" stroke="url(#purpleBrushGrad)" stroke-width="10" stroke-linecap="round"/>
+              <defs>
+                <linearGradient id="purpleBrushGrad" x1="0" y1="0" x2="340" y2="0" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#A855F7"/>
+                  <stop offset="0.55" stop-color="#C084FC"/>
+                  <stop offset="1" stop-color="#E879F9"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </h1>
+
+          <p class="hero-role">Full-Stack Developer &amp; Data Analyst</p>
+          <p class="hero-desc">
+            I build modern web applications, automated CRM workflows, Python ETL pipelines, and AI-powered tools.
+          </p>
+
+          <ul class="hero-tech-strip" aria-label="Core technologies">
+            <li>PHP</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>MySQL</li>
+            <li>DigitalOcean</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View My Work <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="assets/downloads/resume.pdf" class="btn btn-outline" download>
+              Download Resume <i class="fa-solid fa-download" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Custom Purple Hijabi Character + Comic Speech Bubble -->
+        <div class="hero-visual">
+          <div class="speech-bubble" aria-hidden="true">
+            <span>LET'S<br>BUILD<br>SOMETHING<br>AWESOME!</span>
+          </div>
+
+          <svg class="hero-spark hero-spark-1" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <path d="M14 2 L16.8 10.6 L26 14 L16.8 17.4 L14 26 L11.2 17.4 L2 14 L11.2 10.6 Z" fill="#E879F9"/>
+          </svg>
+          <svg class="hero-spark hero-spark-2" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2 L14.5 9.5 L22 12 L14.5 14.5 L12 22 L9.5 14.5 L2 12 L9.5 9.5 Z" fill="#C084FC"/>
+          </svg>
+
+          <div class="character-stage">
+            <div class="character-glow" aria-hidden="true"></div>
+            <img
+              src="assets/images/hero-character.png"
+              alt="Illustrated purple-themed character of Fakiah wearing a purple hijab and dark streetwear hoodie with a laptop"
+              class="hero-character-img"
+              width="1024"
+              height="819"
+              fetchpriority="high"
+            >
+          </div>
+        </div>
+      </div>
+
+      <a href="#projects" class="scroll-cue" aria-label="Scroll down to Featured Projects">
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+        <span>Scroll Down</span>
+      </a>
+    </section>
+
+    <!-- ================= FEATURED PROJECTS ================= -->
+    <section id="projects" class="section-block">
+      <div class="container">
+        <div class="dark-panel reveal-card">
+          <div class="panel-header">
+            <div>
+              <div class="heading-doodle-row">
+                <svg class="heading-star" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M18 3 L22 13.5 L33 14.5 L24.5 21.8 L27.2 32.5 L18 26.8 L8.8 32.5 L11.5 21.8 L3 14.5 L14 13.5 Z" stroke="#C084FC" stroke-width="2.6" stroke-linejoin="round" fill="rgba(168,85,247,0.2)"/>
+                </svg>
+                <h2 class="brush-heading">FEATURED PROJECTS</h2>
+                <svg class="heading-squiggle" viewBox="0 0 84 18" fill="none" aria-hidden="true">
+                  <path d="M3 13 C14 3, 24 17, 36 8 C48 0, 58 16, 70 7 C76 3, 80 6, 82 8" stroke="#A855F7" stroke-width="3.2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <p class="panel-subtitle">Here are some of my recent full-stack, CRM &amp; AI projects.</p>
+            </div>
+
+            <button type="button" class="view-all-link" id="toggle-projects-btn" aria-expanded="false">
+              <span class="btn-label">View All Projects</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div class="projects-grid" id="projects-grid">
+            <!-- Featured 4 Projects (always visible) -->
+            <article class="project-card" data-project-id="the-rise">
+              <div class="project-thumb">
+                <img src="assets/images/projects/the-rise-homepage.png" alt="THE RISE BY ADDAR Luxury Homestay Booking Platform" loading="lazy">
+              </div>
+              <div class="project-body">
+                <span class="project-badge badge-purple">Web App</span>
+                <div class="project-title-row">
+                  <h3>THE RISE BY ADDAR</h3>
+                  <button type="button" class="project-open-btn" aria-label="Inspect THE RISE BY ADDAR">
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <p>Luxury Homestay Booking &amp; Payment Gateway</p>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="addar-crm">
+              <div class="project-thumb">
+                <img src="assets/images/projects/addar_crm_dashboard.png" alt="ADDAR Custom CRM Analytics Dashboard" loading="lazy">
+              </div>
+              <div class="project-body">
+                <span class="project-badge badge-orchid">Data &amp; CRM</span>
+                <div class="project-title-row">
+                  <h3>CRM Analytics System</h3>
+                  <button type="button" class="project-open-btn" aria-label="Inspect CRM Analytics System">
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <p>In-House CRM &amp; Python ETL Pipeline</p>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="paylens-ai">
+              <div class="project-thumb">
+                <img src="assets/images/projects/paylens_ai.png" alt="PayLens AI Payroll Analytics Platform" loading="lazy">
+              </div>
+              <div class="project-body">
+                <span class="project-badge badge-indigo">AI Web App</span>
+                <div class="project-title-row">
+                  <h3>PayLens AI</h3>
+                  <button type="button" class="project-open-btn" aria-label="Inspect PayLens AI">
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <p>Payroll Analytics &amp; Anomaly Forecasting</p>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="phishguard-ai">
+              <div class="project-thumb">
+                <img src="assets/images/projects/phishguard_ai.png" alt="PhishGuard AI Phishing Detection System" loading="lazy">
+              </div>
+              <div class="project-body">
+                <span class="project-badge badge-violet">Security AI</span>
+                <div class="project-title-row">
+                  <h3>PhishGuard AI</h3>
+                  <button type="button" class="project-open-btn" aria-label="Inspect PhishGuard AI">
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <p>Real-Time Phishing URL Detection</p>
+              </div>
+            </article>
+
+            <!-- Extra Projects (revealed when clicking View All Projects) -->
+            <article class="project-card extra-project is-hidden" data-project-id="dreambound">
+              <div class="project-thumb">
+                <img src="assets/images/projects/dreambound.png" alt="DreamBound Bookstore System" loading="lazy">
+              </div>
+              <div class="project-body">
+                <span class="project-badge badge-purple">E-Commerce</span>
+                <div class="project-title-row">
+                  <h3>DreamBound Bookstore</h3>
+                  <button type="button" class="project-open-btn" aria-label="Inspect DreamBound Bookstore">
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <p>Full-Stack E-Commerce &amp; Live Analytics</p>
+              </div>
+            </article>
+
+            <article class="project-card extra-project is-hidden" data-project-id="masmed-parcel">
+              <div class="project-thumb">
+                <img src="assets/images/projects/masmedparcel.png" alt="MASMED Parcel Hub Management System" loading="lazy">
+              </div>
+              <div class="project-body">
+                <span class="project-badge badge-indigo">Campus System</span>
+                <div class="project-title-row">
+                  <h3>MASMED Parcel Hub</h3>
+                  <button type="button" class="project-open-btn" aria-label="Inspect MASMED Parcel Hub">
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <p>Campus Parcel Registration &amp; Tracking</p>
+              </div>
+            </article>
+
+            <article class="project-card extra-project is-hidden" data-project-id="makanbijak">
+              <div class="project-thumb">
+                <img src="assets/images/projects/makanbijak_home.png" alt="MakanBijak Smart Meal & Budget Planner" loading="lazy">
+              </div>
+              <div class="project-body">
+                <span class="project-badge badge-orchid">Web App</span>
+                <div class="project-title-row">
+                  <h3>MakanBijak</h3>
+                  <button type="button" class="project-open-btn" aria-label="Inspect MakanBijak">
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <p>Smart Meal &amp; Grocery Budget Planner</p>
+              </div>
+            </article>
+
+            <article class="project-card extra-project is-hidden" data-project-id="flashcard">
+              <div class="project-thumb">
+                <img src="assets/images/projects/flashcard.png" alt="English Flashcard Website" loading="lazy">
+              </div>
+              <div class="project-body">
+                <span class="project-badge badge-violet">Education</span>
+                <div class="project-title-row">
+                  <h3>English Flashcard</h3>
+                  <button type="button" class="project-open-btn" aria-label="Inspect English Flashcard">
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <p>Spaced Repetition &amp; Smart Quiz App</p>
+              </div>
+            </article>
+
+            <article class="project-card extra-project is-hidden" data-project-id="taskmaster">
+              <div class="project-thumb">
+                <img src="assets/images/projects/todo_app.png" alt="TaskMaster AI To-Do App" loading="lazy">
+              </div>
+              <div class="project-body">
+                <span class="project-badge badge-purple">Productivity</span>
+                <div class="project-title-row">
+                  <h3>TaskMaster AI To-Do</h3>
+                  <button type="button" class="project-open-btn" aria-label="Inspect TaskMaster AI To-Do">
+                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <p>Auth, CRUD, Priority Filters &amp; Dark Mode</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MY SKILLS ================= -->
+    <section id="skills" class="section-block skills-section">
+      <div class="container skills-wrap">
+        <div class="skills-header reveal-card">
+          <div class="skills-title-group">
+            <h2 class="brush-heading">MY SKILLS</h2>
+            <svg class="skills-underline" viewBox="0 0 180 16" fill="none" aria-hidden="true">
+              <path d="M4 11 C55 4, 125 5, 176 9" stroke="#A855F7" stroke-width="5.5" stroke-linecap="round"/>
+            </svg>
+            <svg class="skills-loop" viewBox="0 0 54 24" fill="none" aria-hidden="true">
+              <path d="M4 18 C12 2, 22 22, 30 8 C38 -2, 46 20, 52 10" stroke="#E879F9" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="skills-kicker">Tools I work with</span>
+        </div>
+
+        <div class="skills-grid reveal-card">
+          <div class="skill-tile">
+            <i class="devicon-html5-plain colored" aria-hidden="true"></i>
+            <span>HTML5</span>
+          </div>
+          <div class="skill-tile">
+            <i class="devicon-css3-plain colored" aria-hidden="true"></i>
+            <span>CSS3</span>
+          </div>
+          <div class="skill-tile">
+            <i class="devicon-javascript-plain colored" aria-hidden="true"></i>
+            <span>JavaScript</span>
+          </div>
+          <div class="skill-tile">
+            <i class="devicon-php-plain colored" aria-hidden="true"></i>
+            <span>PHP</span>
+          </div>
+          <div class="skill-tile">
+            <i class="devicon-python-plain colored" aria-hidden="true"></i>
+            <span>Python</span>
+          </div>
+          <div class="skill-tile">
+            <i class="devicon-mysql-original colored" aria-hidden="true"></i>
+            <span>MySQL</span>
+          </div>
+          <div class="skill-tile">
+            <i class="devicon-tailwindcss-original colored" aria-hidden="true"></i>
+            <span>Tailwind CSS</span>
+          </div>
+          <div class="skill-tile">
+            <i class="devicon-figma-plain colored" aria-hidden="true"></i>
+            <span>Figma</span>
+          </div>
+          <div class="skill-tile">
+            <i class="devicon-git-plain colored" aria-hidden="true"></i>
+            <span>Git</span>
+          </div>
+          <div class="skill-tile">
+            <i class="devicon-vscode-plain colored" aria-hidden="true"></i>
+            <span>VS Code</span>
+          </div>
+        </div>
+
+        <div class="skills-extra-pills reveal-card" aria-label="Additional technical skills">
+          <span>Java</span>
+          <span>C++</span>
+          <span>SQL</span>
+          <span>DigitalOcean</span>
+          <span>Python ETL</span>
+          <span>ToyyibPay &amp; Billplz API</span>
+          <span>SleekFlow Builder</span>
+          <span>LLMs (Claude · Gemini · OpenAI)</span>
+          <span>Laragon &amp; XAMPP</span>
+          <span>IntelliJ IDEA</span>
+        </div>
+
+        <aside class="skills-side-note" aria-hidden="true">
+          <p class="handwritten-note">Build<br>Design<br>Develop<br>Repeat</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ME ================= -->
+    <section id="about" class="section-block about-section">
+      <div class="container about-outer">
+        <aside class="about-side-left" aria-hidden="true">
+          <p class="handwritten-note">Same<br>Person<br>Different<br>Ideas</p>
+          <svg viewBox="0 0 46 34" fill="none">
+            <path d="M12 4 C6 18, 16 28, 38 26 M30 20 L39 26 L30 31" stroke="#C084FC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </aside>
+
+        <div class="dark-panel about-panel reveal-card">
+          <div class="about-avatar-col">
+            <div class="about-avatar-frame">
+              <img
+                src="assets/images/hero-character.png"
+                alt="Portrait illustration of Fakiah in purple hijab"
+                class="about-character-img"
+                width="280"
+                height="280"
+                loading="lazy"
+              >
+            </div>
+          </div>
+
+          <div class="about-bio-col">
+            <h2 class="brush-heading">ABOUT ME</h2>
+            <p class="about-text">
+              I'm <strong>Fakiah</strong> (Siti Norufakiah Adnan), a Full-Stack Developer &amp; Computer Science student at UiTM Machang with industry experience as an IT Data Analyst Intern at ADDAR Global Sdn Bhd. I love turning complex ideas into clean web applications, automated CRM workflows, and scalable data pipelines.
+            </p>
+            <button type="button" class="btn btn-outline-sm" id="open-about-modal">
+              More About Me <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div class="about-stats-col" aria-label="Career highlights">
+            <div class="stat-item">
+              <i class="fa-solid fa-mug-hot stat-icon" aria-hidden="true"></i>
+              <strong>16+</strong>
+              <span>Projects<br>Completed</span>
+            </div>
+            <div class="stat-item">
+              <i class="fa-solid fa-layer-group stat-icon" aria-hidden="true"></i>
+              <strong>6+</strong>
+              <span>Systems<br>Deployed</span>
+            </div>
+            <div class="stat-item">
+              <i class="fa-regular fa-star stat-icon" aria-hidden="true"></i>
+              <strong>3.30</strong>
+              <span>Diploma<br>CGPA · UiTM</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="about-side-right" aria-hidden="true">
+          <p class="handwritten-note">Better<br>Web<br>Brighter<br>Tomorrow</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT / LET'S WORK TOGETHER ================= -->
+    <section id="contact" class="section-block cta-section">
+      <div class="container cta-grid reveal-card">
+        <div class="cta-headline-col">
+          <h2 class="cta-brush">
+            LET'S<br>WORK<br>TOGETHER!
+          </h2>
+          <svg class="cta-underline" viewBox="0 0 210 22" fill="none" aria-hidden="true">
+            <path d="M6 16 C65 7, 140 5, 204 11" stroke="url(#ctaPurpleGrad)" stroke-width="8" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="ctaPurpleGrad" x1="0" y1="0" x2="210" y2="0" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#A855F7"/>
+                <stop offset="1" stop-color="#E879F9"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+
+        <div class="cta-actions-col">
+          <p class="cta-copy">
+            Have a project in mind, a full-time role, or just want to say hi?<br>
+            I'd love to hear from you.
+          </p>
+          <div class="cta-buttons">
+            <a href="https://wa.me/60103718996?text=Hi%20Fakiah!%20I%20saw%20your%20portfolio%20and%20would%20love%20to%20connect." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <i class="fa-regular fa-paper-plane" aria-hidden="true"></i> Get In Touch <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <button type="button" class="btn btn-email-pill" id="copy-email-btn" data-email="fakiahadnan@gmail.com">
+              <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+              <span>fakiahadnan@gmail.com</span>
+            </button>
+          </div>
+          <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
+        </div>
+
+        <div class="cta-doodle-col" aria-hidden="true">
+          <p class="handwritten-note">Good<br>Ideas<br>Start with<br>a Conversation</p>
+          <div class="cta-sketch-icons">
+            <span class="peace-badge">✌️</span>
+            <span class="smile-badge">☺</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-name">FAKIAH<span class="brand-dot">.</span></span>
+          <span class="brand-role">Full-Stack Developer</span>
+        </a>
+        <p class="footer-tagline">Design. Develop. Create. Grow.</p>
+      </div>
+
+      <div class="footer-socials" aria-label="Social Links">
+        <a href="https://github.com/fakiah03" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+        </a>
+        <a href="https://linkedin.com/in/siti-norufakiah" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+        </a>
+        <a href="https://wa.me/60103718996" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        </a>
+        <a href="mailto:fakiahadnan@gmail.com" aria-label="Email">
+          <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <ul class="footer-nav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Fakiah Adnan. All rights reserved.</p>
+      <p>Made with <span class="heart-purple" aria-label="purple heart">💜</span> for a brighter web.</p>
+    </div>
+
+    <!-- Corner Brush Sticker (matching reference bottom-right) -->
+    <div class="footer-sticker" aria-hidden="true">
+      <span>Keep<br>Creating<br>♡</span>
+    </div>
+  </footer>
+
+  <!-- ================= NATIVE DIALOG: PROJECT DETAILS ================= -->
+  <dialog id="project-dialog" class="portfolio-dialog" closedby="any" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <button type="button" class="dialog-close" id="close-project-dialog" aria-label="Close modal">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div class="dialog-media">
+        <img id="dialog-img" src="" alt="">
+      </div>
+      <div class="dialog-content">
+        <span class="project-badge badge-purple" id="dialog-category"></span>
+        <h3 class="dialog-title" id="dialog-title"></h3>
+        <p class="dialog-desc" id="dialog-desc"></p>
+        <div class="dialog-tags" id="dialog-tags"></div>
+        <div class="dialog-actions">
+          <a id="dialog-repo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <i class="fa-brands fa-github" aria-hidden="true"></i> View Repository
+          </a>
+          <button type="button" class="btn btn-outline-sm" id="close-project-dialog-btn">Close</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ================= NATIVE DIALOG: MORE ABOUT ME ================= -->
+  <dialog id="about-dialog" class="portfolio-dialog" closedby="any" aria-labelledby="about-dialog-title">
+    <div class="dialog-inner about-dialog-inner">
+      <button type="button" class="dialog-close" id="close-about-dialog" aria-label="Close modal">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <span class="project-badge badge-orchid">Open for Full-Time Roles · Immediate Availability</span>
+      <h3 class="dialog-title" id="about-dialog-title">Siti Norufakiah Binti Adnan</h3>
+      <p class="dialog-desc">
+        Software Developer | Data Analyst | Full-Stack Engineer · Based in Rantau Panjang, Kelantan (Open to On-Site, Hybrid, Remote &amp; Relocation).
+      </p>
+
+      <div class="timeline-list">
+        <div class="timeline-item">
+          <h4>IT Data Analyst Assistant (Intern) — ADDAR GLOBAL SDN BHD</h4>
+          <ul>
+            <li><strong>Database Migration &amp; Data Engineering:</strong> Migrated legacy Excel customer records to MySQL (Laragon) via custom Python ETL scripts, automated WhatsApp broadcast tracking pipelines, and integrated DigitalOcean cloud with local MySQL.</li>
+            <li><strong>Custom CRM Development:</strong> Proactively pitched, architected, and deployed an in-house CRM system from scratch to automate SOP-driven sales follow-ups.</li>
+            <li><strong>SleekFlow &amp; Conversational AI:</strong> Built complex multi-branched First-Time Buyer (FTB) feedback workflows and collaborated with an AI developer to integrate conversational AI models.</li>
+            <li><strong>Web &amp; E-Commerce (THE RISE BY ADDAR):</strong> Built a luxury homestay booking platform with interactive date/guest widgets and ToyyibPay &amp; Billplz payment gateway APIs.</li>
+            <li><strong>Web Infrastructure &amp; Hosting:</strong> Conducted technical &amp; cost-benefit evaluations across hosting providers, SSL security, uptime SLAs, and DNS management.</li>
+          </ul>
+        </div>
+        <div class="timeline-item">
+          <h4>Education</h4>
+          <ul>
+            <li><strong>Diploma in Computer Science</strong> — UiTM Machang Campus (Sep 2024 – Present) · CGPA: 3.30</li>
+            <li><strong>Sijil Pelajaran Malaysia (SPM)</strong> — SMK Rantau Panjang, Kelantan (2020 – 2023)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="dialog-actions">
+        <a href="assets/downloads/resume.pdf" class="btn btn-primary" download>
+          <i class="fa-solid fa-download" aria-hidden="true"></i> Download Full CV
+        </a>
+        <a href="https://linkedin.com/in/siti-norufakiah" target="_blank" rel="noopener noreferrer" class="btn btn-outline-sm">
+          LinkedIn Profile <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
